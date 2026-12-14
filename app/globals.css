@@ -1379,6 +1379,344 @@ button {
     min-width: calc(100% - 72px);
   }
 }
+
+/* Responsive layouts for wide desktop, tablet, and phone screens. */
+@media (min-width: 1440px) {
+  .app-shell {
+    max-width: 1360px;
+    padding-right: 56px;
+    padding-left: 56px;
+  }
+  .hero {
+    min-height: 420px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .app-shell {
+    padding-right: 30px;
+    padding-left: 30px;
+  }
+  .hero-art {
+    right: -30px;
+    transform: rotate(3deg) scale(0.86);
+    transform-origin: center right;
+  }
+  .hero-copy {
+    max-width: 54%;
+  }
+  .hero h1 {
+    font-size: clamp(48px, 6vw, 66px);
+  }
+  .workspace-card {
+    padding-right: 24px;
+    padding-left: 24px;
+  }
+  .editor-grid {
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    gap: 16px;
+  }
+}
+
+@media (max-width: 860px) {
+  .app-shell {
+    padding-right: 24px;
+    padding-left: 24px;
+  }
+  .hero {
+    min-height: 355px;
+  }
+  .hero-copy {
+    max-width: 58%;
+  }
+  .hero-art {
+    right: -100px;
+    opacity: 0.65;
+    transform: rotate(3deg) scale(0.78);
+  }
+  .hero-sticker {
+    right: 0;
+    top: 40px;
+  }
+  .editor-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+  .image-preview {
+    height: clamp(220px, 42vw, 360px);
+  }
+  .settings-panel {
+    padding: 18px;
+  }
+  .image-notes,
+  .faq-section {
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+    gap: 24px;
+  }
+}
+
+@media (max-width: 640px) {
+  .app-shell {
+    padding-right: 16px;
+    padding-left: 16px;
+  }
+  .topbar {
+    height: 64px;
+    padding: 0 3px;
+  }
+  .top-right {
+    gap: 8px;
+  }
+  .privacy-pill {
+    padding: 7px 9px;
+    font-size: 9px;
+  }
+  .theme-toggle {
+    flex: 0 0 34px;
+  }
+  .hero {
+    min-height: 0;
+    padding: 34px 0 30px;
+    overflow: hidden;
+  }
+  .hero-copy {
+    max-width: 100%;
+    padding: 12px 0 20px;
+  }
+  .hero h1 {
+    margin: 16px 0 12px;
+    font-size: clamp(42px, 12vw, 58px);
+    letter-spacing: -3.2px;
+  }
+  .hero-subtitle {
+    max-width: 440px;
+    font-size: 14px;
+  }
+  .hero-benefits {
+    flex-wrap: wrap;
+    gap: 10px 16px;
+    margin-top: 17px;
+    font-size: 10px;
+  }
+  .hero-art {
+    right: -245px;
+    top: 76px;
+    opacity: 0.2;
+    transform: rotate(3deg) scale(0.72);
+  }
+  .hero-sticker {
+    display: none;
+  }
+  .workspace-card {
+    padding: 19px 13px 16px;
+    border-radius: 13px;
+  }
+  .workspace-heading {
+    align-items: flex-start;
+    gap: 10px;
+  }
+  .workspace-heading h2 {
+    font-size: 18px;
+    line-height: 1.25;
+  }
+  .workspace-heading p {
+    font-size: 12px;
+    line-height: 1.5;
+  }
+  .supported-note {
+    max-width: 120px;
+    justify-content: flex-end;
+    text-align: right;
+    font-size: 9px;
+  }
+  .dropzone {
+    min-height: 285px;
+    padding: 30px 14px;
+  }
+  .dropzone h3 {
+    font-size: 17px;
+    text-align: center;
+  }
+  .dropzone > p {
+    font-size: 12px;
+    text-align: center;
+  }
+  .dropzone-foot {
+    flex-wrap: wrap;
+    justify-content: center;
+    font-size: 9px;
+  }
+  .settings-panel,
+  .preview-panel {
+    padding: 13px;
+  }
+  .image-preview {
+    height: clamp(190px, 65vw, 320px);
+  }
+  .dimensions-row {
+    gap: 7px;
+  }
+  .dimension-field {
+    min-width: 0;
+    padding: 0 8px;
+    gap: 6px;
+  }
+  .lock-button {
+    flex: 0 0 32px;
+  }
+  .quick-sizes {
+    flex-wrap: wrap;
+  }
+  .quick-sizes button {
+    flex: 1 1 auto;
+    justify-content: center;
+  }
+  .target-size-row {
+    min-width: 0;
+  }
+  .success-result {
+    flex-wrap: wrap;
+    gap: 9px;
+  }
+  .success-copy {
+    min-width: calc(100% - 42px);
+  }
+  .success-result .download-button {
+    width: 100%;
+    justify-content: center;
+  }
+  .batch-card {
+    padding: 19px 13px;
+  }
+  .batch-copy h2 {
+    font-size: 20px;
+    line-height: 1.25;
+  }
+  .batch-copy p {
+    font-size: 12px;
+  }
+  .batch-resize-controls,
+  .batch-output-controls {
+    max-width: none;
+  }
+  .batch-resize-controls > label {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .batch-dimensions {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    gap: 8px;
+  }
+  .batch-dimensions .dimension-field {
+    min-width: 0;
+  }
+  .batch-dimensions .batch-reset {
+    grid-column: 1 / -1;
+    width: 100%;
+  }
+  .batch-actions,
+  .batch-footer {
+    align-items: stretch;
+    flex-direction: column;
+  }
+  .batch-actions > span {
+    text-align: center;
+  }
+  .batch-footer button {
+    width: 100%;
+    justify-content: center;
+  }
+  .batch-row {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    gap: 8px;
+    padding: 9px;
+  }
+  .batch-row > span {
+    min-width: 0;
+  }
+  .batch-row small {
+    grid-column: 2;
+    grid-row: 2;
+  }
+  .batch-row button {
+    grid-column: 3;
+    grid-row: 1 / span 2;
+  }
+  .steps-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+  .step-card {
+    min-height: 132px;
+  }
+  .image-notes,
+  .faq-section {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+  .notes-intro h2,
+  .faq-title h2,
+  .how-heading h2 {
+    font-size: 30px;
+  }
+  .footer {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 12px;
+    height: auto;
+    padding: 16px 0;
+  }
+  .footer > span:nth-child(2) {
+    width: auto;
+    order: initial;
+    font-size: 9px;
+  }
+  .footer-links {
+    margin-left: 0;
+  }
+  .footer > span:last-child {
+    width: auto;
+    padding-bottom: 0;
+    justify-self: end;
+  }
+  .content-page {
+    padding: 28px 18px 60px;
+  }
+  .content-page > .brand {
+    margin-bottom: 42px;
+  }
+  .ad-slot {
+    margin-top: 24px;
+    padding: 10px;
+  }
+}
+
+@media (max-width: 380px) {
+  .app-shell {
+    padding-right: 12px;
+    padding-left: 12px;
+  }
+  .privacy-pill {
+    display: none;
+  }
+  .brand-word {
+    font-size: 17px;
+  }
+  .hero h1 {
+    font-size: 42px;
+  }
+  .supported-note {
+    max-width: 88px;
+  }
+  .workspace-card,
+  .batch-card {
+    padding-right: 11px;
+    padding-left: 11px;
+  }
+}
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
