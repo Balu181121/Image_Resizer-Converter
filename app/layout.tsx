@@ -5,10 +5,27 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Pixraft — Private Image Resizer & Converter",
-  description: "Resize and convert images in your browser. Set dimensions or a target file size, then download your image locally.",
+  description:
+    "Resize and convert images in your browser. Set dimensions or a target file size, then download your image locally.",
 };
 
-export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+export default function RootLayout({
+  children,
+}: Readonly<{ children: React.ReactNode }>) {
   const adsenseClient = process.env.NEXT_PUBLIC_ADSENSE_CLIENT;
-  return <html lang="en" data-theme="dark"><body><ThemeProvider>{children}</ThemeProvider>{adsenseClient?.startsWith("ca-pub-") && <Script async strategy="afterInteractive" crossOrigin="anonymous" src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${adsenseClient}`} />}</body></html>;
+  return (
+    <html lang="en" data-theme="dark">
+      <body>
+        <ThemeProvider>{children}</ThemeProvider>
+        {adsenseClient?.startsWith("ca-pub-") && (
+          <Script
+            async
+            strategy="afterInteractive"
+            crossOrigin="anonymous"
+            src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${adsenseClient}`}
+          />
+        )}
+      </body>
+    </html>
+  );
 }

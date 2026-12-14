@@ -2,6 +2,8 @@
 
 A private image resizing and conversion web app built with Next.js, TypeScript, and Tailwind CSS. Image processing happens in the visitor’s browser.
 
+The editor supports one image at a time. The batch panel accepts up to 100 images, processes them in groups of ten, and downloads completed results in a ZIP file. Set maximum batch dimensions, output format, quality, and target size directly in the batch panel; aspect ratios are preserved and blank dimensions retain the source size. The target is a maximum file size per image. Batch processing uses the same browser canvas encoding and target-size strategy as the single-image editor. The file list does not load image previews; batches over 100 MB show a memory warning. After downloading a completed batch, clear it to start another group of up to 100 images.
+
 ## Run locally
 
 ```bash
