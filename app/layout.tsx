@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import Script from "next/script";
 import { ThemeProvider } from "./components/ThemeProvider";
 import "./globals.css";
@@ -7,6 +7,11 @@ export const metadata: Metadata = {
   title: "Pixraft — Private Image Resizer & Converter",
   description:
     "Resize and convert images in your browser. Set dimensions or a target file size, then download your image locally.",
+};
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
 };
 
 export default function RootLayout({

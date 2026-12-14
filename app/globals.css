@@ -3665,3 +3665,190 @@ input[type="number"]::-webkit-outer-spin-button {
     gap: 4px;
   }
 }
+
+/* Final overrides follow the theme styles so mobile rules always win. */
+@media (max-width: 860px) {
+  .app-shell {
+    width: 100%;
+    max-width: 100%;
+  }
+  .editor-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .hero-copy {
+    position: relative;
+    z-index: 2;
+  }
+}
+
+@media (max-width: 640px) {
+  html,
+  body {
+    width: 100%;
+    min-width: 320px;
+    overflow-x: hidden;
+  }
+  .app-shell {
+    width: 100%;
+    max-width: 100%;
+    padding-right: 16px;
+    padding-left: 16px;
+  }
+  .topbar {
+    width: 100%;
+    min-width: 0;
+    height: 60px;
+    padding: 0 10px;
+    border-radius: 18px;
+  }
+  .top-right {
+    flex: 0 0 auto;
+  }
+  .hero {
+    display: block;
+    width: 100%;
+    min-height: 0;
+    padding: 32px 0 22px;
+    overflow: hidden;
+  }
+  .hero-copy {
+    width: 100%;
+    max-width: 100%;
+    padding: 12px 0 16px;
+  }
+  .hero h1 {
+    max-width: 100%;
+    font-size: clamp(42px, 12vw, 58px);
+    line-height: 1;
+    letter-spacing: -3px;
+    overflow-wrap: anywhere;
+  }
+  .hero-subtitle {
+    max-width: 100%;
+    font-size: 14px;
+  }
+  .hero-benefits {
+    flex-wrap: wrap;
+    gap: 9px 14px;
+    font-size: 10px;
+  }
+  .hero-sticker {
+    display: none;
+  }
+  .hero-art {
+    right: -260px;
+    top: 55px;
+    z-index: 0;
+    opacity: 0.08;
+    transform: rotate(3deg) scale(0.66);
+  }
+  .workspace-card,
+  .batch-card {
+    width: 100%;
+    min-width: 0;
+  }
+  .workspace-card {
+    padding: 18px 12px 15px;
+  }
+  .workspace-heading {
+    align-items: flex-start;
+    gap: 8px;
+  }
+  .workspace-heading > div {
+    min-width: 0;
+  }
+  .workspace-heading h2 {
+    font-size: 18px;
+    line-height: 1.25;
+  }
+  .supported-note {
+    flex: 0 0 auto;
+    max-width: 105px;
+    font-size: 9px;
+    text-align: right;
+  }
+  .editor-grid {
+    min-width: 0;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+  .preview-panel,
+  .settings-panel {
+    min-width: 0;
+    padding: 12px;
+  }
+  .image-preview {
+    height: clamp(190px, 62vw, 300px);
+  }
+  .dimensions-row,
+  .target-size-row {
+    min-width: 0;
+  }
+  .dimension-field {
+    min-width: 0;
+  }
+  .batch-card {
+    padding: 18px 12px;
+  }
+  .batch-dimensions {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    gap: 8px;
+  }
+  .batch-dimensions .dimension-field {
+    min-width: 0;
+  }
+  .batch-dimensions .batch-reset {
+    grid-column: 1 / -1;
+    width: 100%;
+  }
+  .batch-output-controls {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .batch-actions,
+  .batch-footer {
+    align-items: stretch;
+    flex-direction: column;
+  }
+  .batch-footer button,
+  .batch-actions .upload-button {
+    width: 100%;
+    justify-content: center;
+  }
+  .steps-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .image-notes,
+  .faq-section {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .footer {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    height: auto;
+    gap: 12px;
+    padding: 16px 0;
+  }
+  .footer > span:last-child {
+    width: auto;
+    padding-bottom: 0;
+  }
+}
+
+@media (max-width: 380px) {
+  .app-shell {
+    padding-right: 12px;
+    padding-left: 12px;
+  }
+  .privacy-pill {
+    display: none;
+  }
+  .hero h1 {
+    font-size: 42px;
+  }
+  .workspace-card,
+  .batch-card {
+    padding-right: 10px;
+    padding-left: 10px;
+  }
+}
